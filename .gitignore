@@ -1,0 +1,16 @@
+# Virtual Environment (Very important to ignore!)
+venv/
+.venv/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Project Specific Output
+# Ignore the generated result image so it doesn't clutter your repo
+result.png
+
+# Operating System files
+.DS_Store
+Thumbs.db
